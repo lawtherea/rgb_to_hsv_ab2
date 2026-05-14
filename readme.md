@@ -6,9 +6,10 @@ This repository contains a Python program that receives an RGB image, converts i
 
 The project was developed for educational purposes and as an extra-credit assignment for the AB2 assessment of the Computer Graphics course.
 
-## 👥 Student:
+## 👥 Students:
 
 Leila Maria Biggi de Souza Cavalcante
+Wyvian Valença
 
 ## HSV Color Space
 
