@@ -8,8 +8,8 @@ The project was developed for educational purposes and as an extra-credit assign
 
 ## 👥 Students:
 
-Leila Maria Biggi de Souza Cavalcante
-Wyvian Valença
+- Leila Maria Biggi de Souza Cavalcante
+- Wyvian Gabrielly Cavalcante Valenca
 
 ## HSV Color Space
 
